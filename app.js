@@ -1,6 +1,6 @@
 import { SITE, ABOUT, PROJECTS } from './data.js';
 
-const C = { bg: '#18181B', bg2: '#1F1F23', bg3: '#27272A', line: '#3F3F46', main: '#8B5CF6', text: '#FAFAFA', muted: '#A1A1AA', accent: '#A3E635' };
+const C = { bg: '#0A0A0A', bg2: '#141414', bg3: '#1E1E1E', line: '#333333', main: '#F5F5F5', text: '#F5F5F5', muted: '#8C8C8C', accent: '#A3A3A3' };
 const AUTOPLAY_MS = 6000;
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -43,7 +43,7 @@ const COVERS = {
     const cards = [
       { r: -24, c: C.main, t: '攻擊', n: '6' },
       { r: -8, c: C.accent, t: '格擋', n: '5' },
-      { r: 8, c: '#38BDF8', t: '技能', n: '+2' },
+      { r: 8, c: '#737373', t: '技能', n: '+2' },
       { r: 24, c: C.main, t: '重擊', n: '12' },
     ];
     cards.forEach((k, i) => {
@@ -80,13 +80,13 @@ const COVERS = {
       s += `<text x="${x0 + c * cell + cell / 2}" y="${y0 + r * cell + cell / 2 + 9}" text-anchor="middle" font-family="monospace" font-size="24" fill="${C.text}">${ch}</text>`;
     });
     s += `<text x="${x0 + 4 * cell + cell / 2}" y="${y0 + 4 * cell + cell / 2 + 9}" text-anchor="middle" font-family="monospace" font-size="24" fill="${C.main}" font-weight="700">5</text>`;
-    s += `<text x="${x0 + cell / 2}" y="${y0 + 6 * cell + cell / 2 + 9}" text-anchor="middle" font-family="monospace" font-size="24" fill="#F87171">4</text>`;
+    s += `<text x="${x0 + cell / 2}" y="${y0 + 6 * cell + cell / 2 + 9}" text-anchor="middle" font-family="monospace" font-size="24" fill="#6B6B6B">4</text>`;
     return svg(s);
   },
   browser() {
     let s = `<rect x="110" y="60" width="580" height="380" rx="12" fill="${C.bg2}" stroke="${C.line}"/>
       <path d="M110 72a12 12 0 0 1 12-12h556a12 12 0 0 1 12 12v24H110z" fill="${C.bg3}"/>
-      <circle cx="132" cy="78" r="6" fill="#F87171"/><circle cx="152" cy="78" r="6" fill="${C.accent}"/><circle cx="172" cy="78" r="6" fill="${C.main}"/>
+      <circle cx="132" cy="78" r="6" fill="#6B6B6B"/><circle cx="152" cy="78" r="6" fill="${C.accent}"/><circle cx="172" cy="78" r="6" fill="${C.main}"/>
       <rect x="200" y="70" width="300" height="16" rx="8" fill="${C.bg}"/>
       <rect x="130" y="112" width="540" height="190" rx="6" fill="${C.main}" opacity=".16"/>
       <circle cx="560" cy="180" r="56" fill="${C.accent}" opacity=".75"/>
@@ -102,9 +102,9 @@ const COVERS = {
     const rows = [
       { t: '固定支出', w: 0.32, c: C.main },
       { t: '緊急備用金', w: 0.12, c: C.accent },
-      { t: '儲蓄與投資', w: 0.24, c: '#38BDF8' },
-      { t: '生活費', w: 0.22, c: '#F472B6' },
-      { t: '大額支出', w: 0.1, c: '#F87171' },
+      { t: '儲蓄與投資', w: 0.24, c: '#737373' },
+      { t: '生活費', w: 0.22, c: '#525252' },
+      { t: '大額支出', w: 0.1, c: '#6B6B6B' },
     ];
     let s = `<text x="150" y="104" font-family="monospace" font-size="20" fill="${C.muted}">剩餘可花</text>
       <text x="650" y="108" text-anchor="end" font-family="monospace" font-size="34" font-weight="700" fill="${C.main}">NT$ 0</text>`;
