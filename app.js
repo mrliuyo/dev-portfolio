@@ -1,6 +1,6 @@
 import { SITE, ABOUT, PROJECTS } from './data.js';
 
-const C = { bg: '#0D1117', bg2: '#131A23', bg3: '#1A2330', line: '#263243', main: '#2DD4BF', text: '#E6EDF3', muted: '#8B98A9', accent: '#F59E0B' };
+const C = { bg: '#18181B', bg2: '#1F1F23', bg3: '#27272A', line: '#3F3F46', main: '#8B5CF6', text: '#FAFAFA', muted: '#A1A1AA', accent: '#A3E635' };
 const AUTOPLAY_MS = 6000;
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -43,7 +43,7 @@ const COVERS = {
     const cards = [
       { r: -24, c: C.main, t: '攻擊', n: '6' },
       { r: -8, c: C.accent, t: '格擋', n: '5' },
-      { r: 8, c: '#A78BFA', t: '技能', n: '+2' },
+      { r: 8, c: '#38BDF8', t: '技能', n: '+2' },
       { r: 24, c: C.main, t: '重擊', n: '12' },
     ];
     cards.forEach((k, i) => {
@@ -102,8 +102,8 @@ const COVERS = {
     const rows = [
       { t: '固定支出', w: 0.32, c: C.main },
       { t: '緊急備用金', w: 0.12, c: C.accent },
-      { t: '儲蓄與投資', w: 0.24, c: '#A78BFA' },
-      { t: '生活費', w: 0.22, c: '#60A5FA' },
+      { t: '儲蓄與投資', w: 0.24, c: '#38BDF8' },
+      { t: '生活費', w: 0.22, c: '#F472B6' },
       { t: '大額支出', w: 0.1, c: '#F87171' },
     ];
     let s = `<text x="150" y="104" font-family="monospace" font-size="20" fill="${C.muted}">剩餘可花</text>
