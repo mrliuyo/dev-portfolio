@@ -130,7 +130,7 @@ const cover = (p) => (COVERS[p.cover] || COVERS.browser)();
 function fillStatic() {
   document.title = `${SITE.name} · 軟體工程師作品集`;
   $('#hero-name').textContent = SITE.name;
-  $('#hero-role').textContent = `> ${SITE.role}`;
+  $('#hero-role').textContent = SITE.role;
   $('#hero-intro').textContent = SITE.intro;
   $('#nav-gh').href = SITE.github;
   $('#year').textContent = new Date().getFullYear();
@@ -285,7 +285,7 @@ function renderDetail(p) {
     ? `<div class="contact-links">${p.links
         .map((l, k) => `<a class="btn${k === 0 ? ' primary' : ''}" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a>`)
         .join('')}</div>`
-    : `<p class="private">// 私有專案，原始碼不公開；歡迎來信詢問細節</p>`;
+    : `<p class="private">私有專案，原始碼不公開；歡迎來信詢問細節</p>`;
 
   $('#view-detail').innerHTML = `
     <a class="back" href="#/">← 回到作品</a>
