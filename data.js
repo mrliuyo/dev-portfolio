@@ -6,7 +6,7 @@ export const SITE = {
   role: '軟體工程師 · 遊戲與前端',
   intro:
     '我做會動、能玩、好用的東西：從 Unity 遊戲、網頁小遊戲，到讓 AI 幫忙寫程式的工作流程。',
-  email: 'hello@example.com', // TODO：換成你的 Email
+  email: 'asd23731820@gmail.com',
   github: 'https://github.com/mrliuyo',
 };
 

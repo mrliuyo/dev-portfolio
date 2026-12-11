@@ -11,7 +11,7 @@
 
 只要改 `data.js`：
 
-- `SITE`：名字、職稱、一句話介紹、Email（目前是佔位的 `hello@example.com`）、GitHub
+- `SITE`：名字、職稱、一句話介紹、Email、GitHub
 - `ABOUT`：自我介紹段落、基本資料、技能
 - `PROJECTS`：作品。`cover` 是示意圖種類（`office`、`cards`、`sudoku`、`browser`、`budget`，畫法在 `app.js` 的 `COVERS`）
 
