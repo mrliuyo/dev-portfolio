@@ -32,6 +32,33 @@ export const ABOUT = {
 // cover：作品卡的示意圖種類（見 app.js 的 COVERS）
 export const PROJECTS = [
   {
+    slug: 'chain-arena',
+    title: '鎖鏈角鬥場',
+    tagline: '兩名角鬥士被一條鐵鏈綁在一起，甩動鎖鏈撐過六場野獸戰鬥',
+    year: '2026',
+    role: '個人專案 · 遊戲設計與開發',
+    status: '可玩',
+    cover: 'arena',
+    tags: ['Three.js', '3D', 'Verlet 物理', '合作遊戲'],
+    summary:
+      '在瀏覽器裡玩的 3D 合作角鬥遊戲。兩名角鬥士被鐵鏈相連：拉直鎖鏈後快速移動或衝刺，甩過去的鏈段就會打傷野獸。可以一人帶 AI 夥伴，也可以兩人同一台電腦一起玩。',
+    features: [
+      '六場戰鬥：野狼、沿紅線衝刺的野豬、紅圈重擊的巨人，最後是會怒吼召喚狼群的獅王',
+      '倒下的隊友會被鎖鏈拖著走，站在旁邊 2 秒就能扶起來',
+      '倒下過的人戰後會帶傷（跛腳、臂傷、驚魂），影響之後的戰鬥',
+      '每場勝利後三選一升級：劍、鎖鏈長度與傷害、HP、衝刺',
+    ],
+    highlights: [
+      '鎖鏈是 16 個節點的 Verlet 繩索模擬，掃擊傷害依每一段鏈子的速度計算',
+      'AI 夥伴會繞著玩家跑、讓鎖鏈掃過野獸，看到衝刺或重擊預警會衝刺閃開',
+      '模型全部用基本幾何組成，不需要外部模型檔；不需要建置，直接放在 GitHub Pages',
+    ],
+    links: [
+      { label: '線上玩', url: 'https://mrliuyo.github.io/chain-arena/' },
+      { label: '原始碼', url: 'https://github.com/mrliuyo/chain-arena' },
+    ],
+  },
+  {
     slug: 'ai-team',
     title: '我的 AI Team',
     tagline: '像素辦公室裡的十二隻貓同事，真的會幫我寫程式',

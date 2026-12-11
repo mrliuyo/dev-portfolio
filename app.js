@@ -15,6 +15,34 @@ const svg = (inner) =>
     <rect width="800" height="500" fill="${C.bg}"/><rect width="800" height="500" fill="url(#g)"/>${inner}</svg>`;
 
 const COVERS = {
+  arena() {
+    let s = `<circle cx="400" cy="250" r="215" fill="${C.bg2}" stroke="${C.line}" stroke-width="3"/>
+      <circle cx="400" cy="250" r="150" fill="none" stroke="${C.line}" stroke-opacity=".7"/>
+      <circle cx="400" cy="250" r="70" fill="none" stroke="${C.line}" stroke-opacity=".7"/>`;
+    // 鎖鏈
+    const pts = [];
+    for (let i = 0; i <= 14; i++) {
+      const t = i / 14;
+      pts.push([320 + t * 170, 270 - Math.sin(t * Math.PI) * 55 + t * -20]);
+    }
+    pts.forEach(([x, y], i) => {
+      if (i === pts.length - 1) return;
+      const [nx, ny] = pts[i + 1];
+      const a = (Math.atan2(ny - y, nx - x) * 180) / Math.PI;
+      s += `<ellipse cx="${(x + nx) / 2}" cy="${(y + ny) / 2}" rx="8" ry="${i % 2 ? 2.5 : 5}" transform="rotate(${a} ${(x + nx) / 2} ${(y + ny) / 2})" fill="none" stroke="${C.text}" stroke-width="2.5"/>`;
+    });
+    // 兩名角鬥士
+    const glad = (x, y, fill) => `<circle cx="${x}" cy="${y}" r="20" fill="${fill}"/><circle cx="${x}" cy="${y - 4}" r="9" fill="${C.bg}" opacity=".35"/>
+      <rect x="${x + 16}" y="${y - 3}" width="34" height="6" fill="${C.muted}" transform="rotate(-30 ${x + 16} ${y})"/>`;
+    s += glad(320, 270, C.text) + glad(490, 250, C.muted);
+    // 野獸
+    [[250, 170], [560, 330], [470, 140], [280, 360]].forEach(([x, y], i) => {
+      s += `<rect x="${x - 22}" y="${y - 11}" width="44" height="22" rx="4" fill="#5C5C5C" transform="rotate(${i * 40 - 20} ${x} ${y})"/>`;
+    });
+    // 衝刺預警
+    s += `<rect x="560" y="322" width="150" height="16" fill="#E5484D" opacity=".35" transform="rotate(200 560 330)"/>`;
+    return svg(s);
+  },
   office() {
     let s = '';
     // 三張桌子 + 貓
