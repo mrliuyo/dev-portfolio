@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kayo Liu · 軟體工程師作品集</title>
+  <meta name="description" content="軟體工程師 Kayo Liu 的作品集：遊戲、網頁工具與 AI 協作工作流程。" />
+  <meta name="theme-color" content="#0D1117" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230D1117'/%3E%3Ctext x='5' y='23' font-family='monospace' font-size='18' fill='%232DD4BF'%3E%3E_%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip" href="#main">跳到內容</a>
+
+  <header class="topbar">
+    <a class="brand" href="#/" aria-label="回到首頁">
+      <span class="prompt">~/</span><span class="brand-name">kayo</span><span class="caret" aria-hidden="true"></span>
+    </a>
+    <nav class="nav" aria-label="主選單">
+      <a href="#/" data-nav="work">作品</a>
+      <a href="#/about" data-nav="about">關於我</a>
+      <a class="nav-gh" id="nav-gh" href="#" target="_blank" rel="noopener">GitHub ↗</a>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- 首頁 -->
+    <section class="view" id="view-home">
+      <div class="hero wrap">
+        <p class="hero-cmd"><span class="t-accent">$</span> whoami</p>
+        <h1 class="hero-name" id="hero-name"></h1>
+        <p class="hero-role" id="hero-role"></p>
+        <p class="hero-intro" id="hero-intro"></p>
+      </div>
+
+      <section class="work wrap" id="work" aria-labelledby="work-title">
+        <div class="section-head">
+          <h2 id="work-title"><span class="t-accent">//</span> 精選作品</h2>
+          <p class="counter" aria-live="polite"><span id="slide-now">01</span> / <span id="slide-total">05</span></p>
+        </div>
+
+        <div class="carousel" id="carousel" role="region" aria-roledescription="輪播" aria-label="作品輪播" tabindex="0">
+          <div class="track" id="track"></div>
+          <div class="carousel-ui">
+            <button class="arrow" id="prev" type="button" aria-label="上一個作品">←</button>
+            <div class="dots" id="dots" role="tablist" aria-label="選擇作品"></div>
+            <button class="arrow" id="next" type="button" aria-label="下一個作品">→</button>
+          </div>
+          <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+        </div>
+      </section>
+
+      <section class="about wrap" id="about" aria-labelledby="about-title">
+        <div class="section-head">
+          <h2 id="about-title"><span class="t-accent">//</span> 關於我</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text" id="about-text"></div>
+          <aside class="term" aria-label="基本資料">
+            <div class="term-bar"><i></i><i></i><i></i><span>profile.json</span></div>
+            <dl class="term-body" id="about-facts"></dl>
+          </aside>
+        </div>
+        <div class="skills" id="skills"></div>
+        <div class="contact">
+          <p>想合作或聊聊？</p>
+          <div class="contact-links" id="contact-links"></div>
+        </div>
+      </section>
+    </section>
+
+    <!-- 作品詳細頁 -->
+    <article class="view detail wrap" id="view-detail" hidden></article>
+  </main>
+
+  <footer class="footer wrap">
+    <span>© <span id="year"></span> <span id="footer-name"></span></span>
+    <span class="muted">純 HTML / CSS / JS，放在 GitHub Pages</span>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
